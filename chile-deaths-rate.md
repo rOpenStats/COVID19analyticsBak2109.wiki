@@ -1,1 +1,1 @@
-[redirect to Argentina-Chile-Brazil-more-death-rates](https://github.com/rOpenStats/COVID19analytics/wiki/Argentina,-Chile,-Brasil--&-more-death-rates)
+[redirect to Argentina-Chile-Brazil-more-death-rates](https://github.com/rOpenStats/COVID19analytics/wiki/Argentina,-Chile,-Brazil--&-more-death-rates)
