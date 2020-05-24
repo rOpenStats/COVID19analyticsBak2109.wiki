@@ -57,7 +57,7 @@ compared.countries <- c("Argentina", "Brazil", "Chile", "US", "Japan", "Korea, S
  rg <- ReportGeneratorEnhanced$new(data.processor = processor)
 
  ggplot <- rg$ggplotCountriesLines(included.countries = compared.countries,
-                                   field.description  = "Deaths Rates min",
+                                   field.description  = "Death Rates min",
                                    field = "death.rate.min", countries.text = "Compared Countries",
                                    log.scale = TRUE)
 #> Scale for 'y' is already present. Adding another scale for 'y', which will
