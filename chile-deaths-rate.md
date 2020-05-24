@@ -53,10 +53,10 @@
 #> INFO  [13:57:30.971]  {stage: calculating-top-countries}
 #> INFO  [13:57:30.986]  {stage: processed}
 
- comparated.countries <- c("Argentina", "Brazil", "Chile", "US", "Japan", "Korea, South", "Germany", "Japan", "Norway", "Sweden")
+compared.countries <- c("Argentina", "Brazil", "Chile", "US", "Japan", "Korea, South", "Germany", "Japan", "Norway", "Sweden")
  rg <- ReportGeneratorEnhanced$new(data.processor = processor)
 
- ggplot <- rg$ggplotCountriesLines(included.countries = comparated.countries,
+ ggplot <- rg$ggplotCountriesLines(included.countries = compared.countries,
                                    field.description  = "Deaths Rates min",
                                    field = "death.rate.min", countries.text = "Compared Countries",
                                    log.scale = TRUE)
